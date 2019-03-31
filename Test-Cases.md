@@ -42,6 +42,7 @@ Feed screen should show your account feed. And the popular tab should show popul
 ### Notification
 
 # Messages
+Not implemented yet.
 
 # Profile
 ### Follow - Unfollow
@@ -59,6 +60,7 @@ Feed screen should show your account feed. And the popular tab should show popul
 # Comments
 
 # Edit
+Open one of your post. Scroll down press edit button you will see editor screen with your post markdown format. Changed your post content or tab or title press publish button you should go directly your post screen and should see your changed from the published post.
 
 # Tags
 
